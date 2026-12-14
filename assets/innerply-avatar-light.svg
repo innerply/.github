@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="innerply light avatar">
+  <defs>
+    <linearGradient id="innerply-avatar-light-grad" x1="22" y1="74" x2="98" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="48%" stop-color="#c026d3"/>
+      <stop offset="100%" stop-color="#fc6d26"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <g transform="translate(64 64) scale(3.2)">
+    <path fill="#0f172a" d="M42 18H104L86 42H76L69.4 30H47.4L54 42H24Z"/>
+    <path fill="url(#innerply-avatar-light-grad)" d="M37 48H62L54.3 34H66.9L74.6 48H101L83 72H58L65.7 86H53.1L45.4 72H19Z"/>
+    <path fill="#0f172a" d="M34 78H44L50.6 90H72.6L66 78H96L78 102H16Z"/>
+  </g>
+</svg>

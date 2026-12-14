@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="innerply logo mark">
+  <defs>
+    <linearGradient id="innerply-core-grad" x1="22" y1="74" x2="98" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="48%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#fc6d26"/>
+    </linearGradient>
+  </defs>
+  <!-- Top outer ply with opposing-angle mortise slot -->
+  <path fill="currentColor" d="M42 18H104L86 42H76L69.4 30H47.4L54 42H24Z"/>
+  <!-- Middle inner ply with symmetrical opposing dovetail keys -->
+  <path fill="url(#innerply-core-grad)" d="M37 48H62L54.3 34H66.9L74.6 48H101L83 72H58L65.7 86H53.1L45.4 72H19Z"/>
+  <!-- Bottom outer ply with inverted opposing-angle mortise slot -->
+  <path fill="currentColor" d="M34 78H44L50.6 90H72.6L66 78H96L78 102H16Z"/>
+</svg>
