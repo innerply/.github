@@ -4,7 +4,7 @@
 
 Ply links Markdown to code. When a pull request changes a function, reviewers can see which sections of the docs to check. Coding agents can ask for the rules that apply to the files they’re editing.
 
-[Try the walkthrough](https://innerply-2gazdxjhqq-uc.a.run.app/#demo) · [Read the docs](https://ply-3.github.io/ply/docs/) · [Install Ply](https://github.com/ply-3/ply#install)
+[Try the walkthrough](https://ply3.dev/#demo) · [Read the docs](https://ply-3.github.io/ply/docs/) · [Install Ply](https://github.com/ply-3/ply#install)
 
 ## How it works
 
