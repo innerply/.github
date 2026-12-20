@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="ply³ avatar, dark">
+  <!-- The profile picture: three plies, which is what the 3 in the brand mark
+       counts. The square has no rounded corners because GitHub rounds the
+       picture itself. ply3-avatar-dark.png is this drawing at 1024 px. -->
+  <rect width="512" height="512" fill="#07090e"/>
+  <g transform="translate(36.4 40) scale(3.6)" stroke-width="6" stroke-linejoin="round">
+    <path fill="#e2e8f0" stroke="#e2e8f0" d="M32 23h62L84 39H22z"/>
+    <path fill="#fc6d26" stroke="#fc6d26" d="M38 52h62L90 68H28z"/>
+    <path fill="#e2e8f0" stroke="#e2e8f0" d="M32 81h62L84 97H22z"/>
+  </g>
+</svg>
