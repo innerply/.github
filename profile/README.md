@@ -1,5 +1,7 @@
 <a href="https://github.com/ply-3/ply"><img src="https://raw.githubusercontent.com/ply-3/.github/main/assets/ply3.svg" alt="Ply³" width="180"></a>
 
+<a name="founding-principle"></a>**Ply³ should be as easy to adopt as an individual tool, as trustworthy as critical infrastructure, and as valuable as the collective knowledge of an organization.**
+
 **Ply³** (Ply Cubed) ships the `ply` command.
 
 Ply links Markdown to code. When a pull request changes a function, reviewers can see which sections of the docs to check. Coding agents can ask for the rules that apply to the files they’re editing.
