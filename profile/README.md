@@ -8,6 +8,8 @@ Ply links Markdown to code. When a pull request changes a function, reviewers ca
 
 [Try the walkthrough](https://ply3.dev/#demo) · [Read the docs](https://ply-3.github.io/ply/docs/) · [Install Ply](https://github.com/ply-3/ply#install)
 
+[How our founding principle guides what we build](https://github.com/ply-3/.github/blob/main/README.md#how-we-apply-our-founding-principle)
+
 ## How it works
 
 A doc cites code with an anchor in ordinary Markdown:
