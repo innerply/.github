@@ -14,6 +14,16 @@ Use these five principles for every product, design and engineering decision.
 
 **If customers could take all their work elsewhere today at no cost, what would make them choose to stay?**
 
+## How we document decisions
+
+**Generate what can be reconstructed. Preserve what would otherwise be lost.**
+
+Documentation as the durable record of organizational intent will become increasingly important.
+
+Record the requirement, who depends on it, why the team chose this approach and when to reconsider it. Link to the original decision and the checks that protect it. Keep the reason separate from the implementation so the team can change one without losing the other.
+
+A diagram can be rebuilt from the code. The customer commitment behind a design choice may be known only to the people who made it. Write down the reason where the next person can find it.
+
 ## Reviewing a decision
 
 Follow one real task from the first use to the next change.
